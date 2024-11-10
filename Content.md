@@ -4,7 +4,8 @@ Files present in this repository can be grouped in two categories:
 
 ## Quarto files
 
-- :page_facing_up: [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd): the content of the Quarto presentation (including configuration options).
+- :page_facing_up: [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd): the content of the Quarto presentation (including some configuration options).
+- :page_facing_up: [`_quarto.yml`](https://github.com/rdatatoolbox/quarto-template/blob/main/_quarto.yml): the main Quarto configuration file (online used to define the title of the HTML page).
 - :file_folder: [`sections`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections): (optional) a folder used to store sections (`.qmd` files) of the Quarto presentation. These `.qmd` files must be linked in the [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd). Using sections is optional and all content of the presentation can be written in [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd). Here, we split the presentation in 3 sections:
   - :page_facing_up: [`title-slide.qmd`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections/title-slide.qmd): a `.qmd` file for the first slide (title slide).
   - :page_facing_up: [`table-of-contents.qmd`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections/table-of-contents.qmd): a `.qmd` file for the table of contents that can be reused in the presentation (if required).
@@ -24,8 +25,7 @@ Files present in this repository can be grouped in two categories:
 - :page_facing_up: [`LICENSE.md`](https://github.com/rdatatoolbox/quarto-template/tree/main/LICENSE.md): a `markdown` file with the license content (default is [CC BY 4.0](https://choosealicense.com/licenses/cc-by-4.0/)).
 - :page_facing_up: [`CODE_OF_CONDUCT.md`](https://github.com/rdatatoolbox/quarto-template/blob/main/CODE_OF_CONDUCT.md): a `markdown` file describing the code of conduct for contributors.
 - :page_facing_up: [`CONTRIBUTING.md`](https://github.com/rdatatoolbox/quarto-template/blob/main/CONTRIBUTING.md): a `markdown` file describing how contributors can help and be involved in this project.
-- :page_facing_up: [`_quarto.yml`](https://github.com/rdatatoolbox/quarto-template/blob/main/_quarto.yml): the Quarto configuration file (required by the GitHub Action to render the presentation).
-- :file_folder: [`.github`](https://github.com/rdatatoolbox/quarto-template/tree/main/.github): a folder used to store files specific to GitHub. It contains two subfolders: (e.g. automatically render the `.qmd` files after a `git push`).
+- :file_folder: [`.github`](https://github.com/rdatatoolbox/quarto-template/tree/main/.github): a folder used to store files specific to GitHub. It contains two subfolders:
   - :file_folder: [`ISSUE_TEMPLATE`](https://github.com/rdatatoolbox/quarto-template/tree/main/.github/ISSUE_TEMPLATE): a folder containing [Issue templates](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository) written in `markdown`.
   - :file_folder: [`workflows`](https://github.com/rdatatoolbox/quarto-template/tree/main/.github/workflows): a folder containing configuration files (`yaml` files) to define [GitHub Actions](https://github.com/features/actions). It contains only one GitHub action:
     - :page_facing_up: [`quarto-render.yml`](https://github.com/rdatatoolbox/quarto-template/blob/main/.github/workflows/quarto-render.yml): an action that will automatically convert the `index.qmd` into an `index.html` and push presentation files on the [`gh-pages`](https://github.com/rdatatoolbox/quarto-template/tree/gh-pages) branch. This action is triggered after a push on the `main` branch.
