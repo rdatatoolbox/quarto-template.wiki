@@ -4,8 +4,8 @@ Files present in this repository can be grouped in two categories:
 
 ## Quarto files
 
-- :page_facing_up: [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd): the content of the Quarto presentation (including some configuration options).
 - :page_facing_up: [`_quarto.yml`](https://github.com/rdatatoolbox/quarto-template/blob/main/_quarto.yml): the main Quarto configuration file (online used to define the title of the HTML page).
+- :page_facing_up: [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd): the content of the Quarto presentation (including some configuration options).
 - :file_folder: [`sections`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections): (optional) a folder used to store sections (`.qmd` files) of the Quarto presentation. These `.qmd` files must be linked in the [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd). Using sections is optional and all content of the presentation can be written in [`index.qmd`](https://github.com/rdatatoolbox/quarto-template/blob/main/index.qmd). Here, we split the presentation in 3 sections:
   - :page_facing_up: [`title-slide.qmd`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections/title-slide.qmd): a `.qmd` file for the first slide (title slide).
   - :page_facing_up: [`table-of-contents.qmd`](https://github.com/rdatatoolbox/quarto-template/tree/main/sections/table-of-contents.qmd): a `.qmd` file for the table of contents that can be reused in the presentation (if required).
