@@ -6,54 +6,67 @@ If you want to render the slides locally, you need to install the following tool
 - [`R`](https://cran.r-project.org/) and [`RStudio Desktop`](https://posit.co/download/rstudio-desktop/)
 - [`Quarto CLI`](https://quarto.org/docs/get-started/)
 
+Then, [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your new repository.
+
 ## Repository metadata
 
-Before starting writing your new presentation, you have to change the content of some files.
+**Before starting** writing your new presentation, you have to change the content of some files.
 
-**Author email**
+- **`CONTRIBUTING.md`**
+  1. change the URL of the repository in several places
+  2. change the email of the maintainer of the repository
 
-Change your email:
+- **`CODE_OF_CONDUCT.md`**
+  1. change the email of the maintainer of the repository
 
-- in the `CONTRIBUTING.md`
-- in the `CODE_OF_CONDUCT.md`
-- in the `sections/title-slide.md`
+- **`_quarto.yml`**
+  1. change the title of the presentation in the tags `title` and `pagetitle`
 
-**Repository name and URL**
+- **`index.qmd`**
+  1. change the URL of the repository in the tag `footer`
+  2. change the path to your own `.scss` style in the tag `style` (if needed)
 
-Change the repository name and URL:
+- **`sections/title-slide.qmd`**
+  1. change the title of the presentation (inside `::: {.title}` and `:::`)
+  2. change the subtitle of the presentation (inside `::: {.subtitle}` and `:::`)
+  3. change first author name and social links (inside `::: {.column .author width="32%"}` and `:::`)
+  4. change first author affiliation (inside `::: {.column .affiliation width="32%"}` and `:::`)
+  5. add additional authors (up to two)
 
-- in the `README.md`
-- in the `CONTRIBUTING.md`
-- in the `CODE_OF_CONDUCT.md`
-- in the YAML header of the `index.qmd`
+- **`images/logo-title-slide.png`**
+  1. replace (but keep the same file name) this file to use your own image in the title slide
 
-**Repository description**
+- **`images/logo-affiliation.png`**
+  1. replace (but keep the same file name) this file to use your own image in the slide footer
 
-Adapt the content of the `README.md` to better describe your repository.
+- **`README.md`**
+  1. remove the first chunk (link to this wiki)
+  1. change the name of the GitHub account (`rdatatoolbox`) in several places
+  1. change the name of the repository (`quarto-template`) in several places
+  1. change the title, subtitle and image of the repository after `<!-- Logo & Title -->`
+  1. edit the section Citation (after `## Citation`)
+  1. remove or edit the section Acknowledgments (after `## Acknowledgments`)
+  1. modify other sections as you want
 
-**Title slide**
+- **`images/readme/logo-readme.png`**
+  1. replace (but keep the same file name) this file to use your own image in the README
 
-Change the content (title, subtitle, authors, links and images) of the title slide in `sections/title-slide.qmd`. To change images, add new images in the `images/` folder. Two images are currently used:
+- **`images/wiki/`**
+  1. delete this folder (only used for this Wiki)
 
-- the `logo-affiliation.png` is used in the slide footer
-- the `logo-title-slide.png` is used in the title slide
+<br/>
 
-**License**
-
-If you want to use a different license (default is [CC BY 4.0](https://choosealicense.com/licenses/cc-by-4.0/)), you have to change:
-
-- the content of the `LICENSE.md` file
-- the license badge in the `README.md`
-
-**Wiki**
-
-When you use this template, the Wiki is also copied in your new repository. You may want to disable this Wiki. Go in the **Settings** of your repository and uncheck the Wiki option.
+> [!NOTE]  
+> If you want to use a different license (default is [CC BY 4.0](https://choosealicense.com/licenses/cc-by-4.0/)), you have to:
+> 1. change the content of the `LICENSE.md` file (visit the website [choosealicense](https://choosealicense.com/))
+> 1. use a different license badge in the `README.md`
+> 1. change the license name and icon in the tag `footer` of the `index.qmd`
 
 ## Editing slide content
 
 **File organization**
 
-The Quarto template splits the presentation (`index.qmd`) into sections (`.qmd` files stored in `sections/`). You can create as many sections as you like. You have to link a new section in the `index.qmd` as follow:
+The Quarto template splits the presentation into sections (`.qmd` files stored in `sections/`). You can create as many sections as you like. You have to link a new section in the `index.qmd` as follow:
 
 ````r
 ```{r}
@@ -61,7 +74,7 @@ The Quarto template splits the presentation (`index.qmd`) into sections (`.qmd` 
 ```
 ````
 
-Alternatively, you can copy the content of all `qmd` files of the `sections/` folder inside the `index.qmd` and delete the `sections/` folder. But working with [child](https://bookdown.org/yihui/rmarkdown-cookbook/child-document.html) `qmd` makes easier the writing process, especially if you have a long presentation or want to reuse some slides.
+Alternatively, you can copy the content of all `qmd` files of the `sections/` folder inside the `index.qmd` and delete the `sections/` folder. But working with [child documents](https://bookdown.org/yihui/rmarkdown-cookbook/child-document.html) makes easier the writing process, especially if you have a long presentation or want to reuse some slides.
 
 **Theme**
 
