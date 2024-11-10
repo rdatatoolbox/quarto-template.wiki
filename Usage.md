@@ -8,6 +8,8 @@ If you want to render the slides locally, you need to install the following tool
 
 Then, [clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) your new repository.
 
+<br/>
+
 ## Repository metadata
 
 **Before starting** writing your new presentation, you have to change the content of some files.
@@ -62,6 +64,8 @@ Then, [clone](https://docs.github.com/en/repositories/creating-and-managing-repo
 > 1. use a different license badge in the `README.md`
 > 1. change the license name and icon in the tag `footer` of the `index.qmd`
 
+<br/>
+
 ## Editing slide content
 
 **File organization**
@@ -92,6 +96,7 @@ If you are not familiar with the Quarto and RMarkdown syntax, you can have a loo
 
 To locally render the slides, open the `index.qmd` in RStudio and click on the button **Render**. This will create an `index.html` containing your presentation. Open the `index.html` in your favorite web browser to see your slides.
 
+<br/>
 
 ## Updating online slides
 
