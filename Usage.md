@@ -92,6 +92,10 @@ theme: [default, "styles/new-theme.scss"]
 
 If you are not familiar with the Quarto and RMarkdown syntax, you can have a look at the [**Quarto Guide**](https://quarto.org/docs/guide/).
 
+
+<br/>
+
+
 ## Rendering slides locally
 
 To locally render the slides, open the `index.qmd` in RStudio and click on the button **Render**. This will create an `index.html` containing your presentation. Open the `index.html` in your favorite web browser to see your slides.
